@@ -11,3 +11,4 @@ function scrollToTop() {
     behavior: "smooth",
   });
 }
+
