@@ -1,0 +1,27 @@
+body {
+    background-image: url("images/color4.jpeg");
+    background-size:cover; 
+    background-position: center;
+    margin-top: 50%;
+    margin: 0; 
+    height: 100vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    image-rendering: optimizeQuality; 
+    
+}
+ .button_title{
+    border-radius: 30%;
+    text-decoration: none;
+    color: rgb(82, 82, 201);
+ }
+h1{
+    color: white;
+    text-align: center;
+    font-family: 'Roboto',sans-serif;
+    border: 3px solid ;
+    border-radius:15% ;
+    margin-left: 30%;
+    margin-right: 30%;
+}
