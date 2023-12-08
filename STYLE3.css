@@ -1,38 +1,35 @@
-body{
-    text-align: center;
-    margin: 0%;
+body {
+    background:linear-gradient(white,rgb(241, 51, 83),red) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    image-rendering: optimizeQuality; 
+    min-height: 100vh;
+
+}
+ .button_title{
+    border-radius: 50px;
+    text-decoration: none;
     background-color: black;
-    min-height: 200vh;
-}
-.box{
-    border: 6px solid black;
-    transition: 0.25s ease;
-    background:linear-gradient(white, cyan);
-    padding: 10px;
-    margin-left: 30%;
-    margin-right: 30%;
-    margin-top: 2%;
+    margin-left: 40%;
+ }
+h1{
+    color: white;
     text-align: center;
-    border-radius: 30px;
+    font-family: 'Roboto',sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px #888;
+    opacity: 1;
+    transition: transform 0.3s ease-in-out;
+}
 
+img:hover {
+    transform: scale(1.1);
 }
-span{
-    visibility: hidden;
-    width: 240%;
-    text-align: center;
-    border-radius: 20%;
-    transition: 0,3s ease;
-    transform: translate(10px);
-}
-.box:hover span{
-    visibility: visible;
-    color: black;
-    font-size: 120%;
-    transform: translate(20px);
-    font-weight: 1000;
-    margin-bottom: 10%;
-    font-family: 'Times New Roman', Times, serif;
-    
-    
 
-}

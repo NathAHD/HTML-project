@@ -4,10 +4,10 @@ window.onload = function () {
 };
 
 function scrollToTop() {
-  var h1Position = document.querySelector("h1").offsetTop;
+  var DIVPosition = document.querySelector(".box").offsetTop;
   
   window.scrollTo({
-    top: h1Position,
+    top: DIVPosition,
     behavior: "smooth",
   });
 }
