@@ -13,8 +13,10 @@ function scrollToTop() {
 }
 var menu_c= document.querySelector(".menu-content");
 var vmenu= document.querySelector(".menu-bar");
-function click(){
-  if(menu_c.style.visibility === "hidden"){
+function click()
+{
+  if(menu_c.style.visibility === "hidden")
+  {
     menu_c.style.visibility = "visible";
   }
   else
@@ -24,7 +26,3 @@ function click(){
 
 vmenu.addEventListener("click",click);
 
-var acceuil = document.querySelector(".box");
-function acceuil() {
-    acceuil.classList.add("visible") = 1;
-}
