@@ -4,7 +4,7 @@ window.onload = function () {
 };
 
 function scrollToTop() {
-  var menuPosition = document.querySelector(".button-menu").offsetTop;
+  var menuPosition = document.querySelector("#button-menu").offsetTop;
   
   window.scrollTo({
     top: menuPosition,
@@ -25,4 +25,5 @@ function click()
 }
 
 vmenu.addEventListener("click",click);
+
 

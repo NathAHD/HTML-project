@@ -126,29 +126,25 @@ table th{
   p span{
     color: rgb(12, 12, 26);
   }
-  .top{
+  #BAS{
     background-color:aliceblue;
-    border:none;
     padding: 0px ;
     font-size: 12px;
     cursor: pointer;
-    border-radius: 20%;
-}
-.top a{
     text-decoration: none;
     color: rgb(51, 57, 143);
     font-size: 40px;
+    border-radius: 20%;
+    border:none;
 
 }
-.next{
+#next{
     background-color:aliceblue;
     border:none;
     padding: 0px ;
     font-size: 12px;
     cursor: pointer;
     border-radius: 20%;
-}
-.next a{
     text-decoration: none;
     color: rgb(51, 57, 143);
     font-size: 40px;

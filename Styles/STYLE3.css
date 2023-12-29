@@ -1,28 +1,41 @@
-body {
+body 
+{
     background-color: white ;
-    background-size: cover;
-    background-repeat: no-repeat;
-    image-rendering: optimizeQuality; 
     min-height: 100vh;
-
+    font-size: 25px;
 }
- .button_title{
+ .button_title
+ {
     border-radius: 50px;
     text-decoration: none;
     background-color: black;
     margin-left: 40%;
  }
-h1{
+h1
+{
     color: white;
     text-align: center;
     font-family: 'Roboto',sans-serif;
 }
-P{
+P
+{
     font-size: 25px;
     margin-right: 20%;
 }
-img{
+img
+{
     position: relative;
     width: 15%;
     height: 15%;
+}
+table
+{
+    border : solid 1px;
+    border-collapse: collapse;
+    margin-right: 30%;
+}
+td
+{
+    border :solid;
+
 }
