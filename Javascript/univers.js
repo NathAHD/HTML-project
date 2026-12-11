@@ -75,6 +75,12 @@
     }
 
     function redimensionner() {
+        // Sur téléphone, la barre d'adresse qui se cache change seulement la hauteur :
+        // on garde alors les mêmes étoiles au lieu de tout retirer au hasard.
+        if (canvas.width === window.innerWidth && etoiles.length > 0) {
+            canvas.height = window.innerHeight;
+            return;
+        }
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
         var aire = canvas.width * canvas.height;
