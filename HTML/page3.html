@@ -10,19 +10,33 @@
         <link rel="shortcut icon" href="../images/color2.jpeg"/>
     </head>
     <body>
+        <section>
+            <div class="sommaire">
+                <img class="firstimg" src="../images/îconehamb.png" alt="îcone sommaire">
+                <nav class="menu">
+                    <a href="#Jup">Jupiter cliquable</a>
+                    <br>
+                    <a href="#vid">Vidéo</a>
+                    <br>
+                    <a href="#Brids">Les Brids</a>
+                    <br>
+                    <button id="TH" onclick="Theme()">Theme</button>
 
-        <button class="button_title">
-            <h1>XORB et les Brids</h1>
-        </button>
+                </nav>
+            </div>
 
-        <p>
+            <h1 id="H" class="button_title">
+                XORB et les Brids            
+            </h1>
+        </section>
+        <article>
             <div>
                 Là-haut, quelque part dans l'univers, il y a un gars qu'on appelle le Dieu Uranus. 
                 Mais pour être honnête, il n'est pas vraiment le genre de divinité à laquelle on pense généralement. Son vrai nom, c'est XORB, et il a un passé sanglant. 
                 <br><br>
                 <img src="../images/XORB.png" alt="Photo de XORB"> <br>
             </div>
-
+            <br><br>
 
             <div>
                 XORB a traîné sa puissance cosmique à travers des époques entières, foutant le bazar partout où il passe. On parle de guerres cosmiques, de planètes qui se sont mangés des cycones de 7000KM de diamètre et des séismes de magnitudes 25,7 .
@@ -30,15 +44,15 @@
                 <br><br>
                 <img src="../images/battlefield2.jpeg" alt=" Champ de bataille dévasté"> <br>
             </div>
+            <br><br>
 
-
-            <div>
+            <div id="Jup">
                 La planete jupither a été une victime. 
                 Sa population d'extraterrestre a été décimé mais en guise de signature, XORb a laisser tourner le cyclone de 5000KM de diamètre qu'il avait crée. 
                 <br><br>
-                <a href="https://bit.ly/3RPXEFf"> <img src="../images/Jupiter.jpeg" alt="Jupiter"></a>
+                <a href="https://bit.ly/3RPXEFf"> <img src="../images/Jupiter.jpg" alt="Jupiter"> <br>Pour plus d'infos</a>
             </div>
-
+            <br><br>
             <div>
                 Les légendes racontent comment XORB apparait comme une tornade cosmique, balançant des énergies qui ravagent tout sur leur passage. 
                 De plus, il dispose d'une armée de soldat redoutables et invaincu qui sème le chaos. 
@@ -47,14 +61,16 @@
                 <img src="../images/War2.jpeg" alt="soldat"> 
                 <img src="../images/War3.jpeg" alt="soldat">
             </div>
-            
+            <br><br>
             <div>
                 Généralement quand il chosit de détruire une planete , souvent par caprice , on peut déja la consider disparu .
                 C'est l'apocalypse à chaque fois.
                 <br><br>
                 <img src="../images/burnedplanet.jpeg" alt="terre detruite"> <br>
             </div>
-
+            <br><br>
+            <video id="vid" controls src="../Medias/exp_omQED5Z4.mp4" ></video>
+            <br><br>
             <div>
                 Terre D43, comme d'autres avant elle, est maintenant sur la trajectoire de Xorb. 
                 Mais comme de nombreuses planètes qui ont luté avant eux,ils ne resterons pas les bras croisés.
@@ -65,8 +81,9 @@
             
             En effet , terre D43 dispose d'un atout non négligeable. Il ne s'agit pas d'armes nucléaires ni d'armées massives. 
             On parle ici de personnes; 5 personnes qualifiées de génies et dotées d'un talent sans précédant dans leur dommaine de predilection.
-            On les appels: Les Brids.On a :
-            <table>
+            On les appels: Les Brids. On a :
+            <br><br>
+            <table id="Brids">
                 <thead>
                     <tr>
                         <td>Brids</td>
@@ -104,32 +121,28 @@
                     </tr>
                 </tbody>
             </table>
-        </p>
-        <div >
-            <button class="back">
-                <h3>
-                    <a id="back" href="page2.xhtml">&#8656;</a>
-                </h3>
-            </button>
-            <button class="back">
-                <h3>
-                    <a id="BAS" href="">&#8657;</a>
-                </h3>
-            </button>
-            <button class="HOME">
-                <h3>
-                    <a href="../HTML/index.html">HOME 
-                    </a>
-                </h3>
-            </button>
-            <button class="NEXT">
-                <h3>
-                    <a href="page4.html">&#8658;
-                    </a>
-                </h3>
-            </button>
+            <hr>
+            Ils constituent le futur de leur planète et par conséquent leur disparition serais synonyme de la disparition de l'histoire de toute leur planète. 
+            Ils ont donc décider de mettre leur dernier espoir dans un projet : "La S-Clone Machine". 
+            Il s'agit de transférer son âme dans une machine qui à son tour créera un nouveau corps en y injectant l'âme ,de la personne avant de l'envoyer sur terre. 
+            Ils aurais pu s'envoyer eux même mais ils manquent de temps car les preparatifs sont long. Dès lors , Harry et son assistante Charlotte se mette à concevoir la machine. Le projet de l'espoir est lancé. 
+        </article>
+        <br><br>
+        <div class="butt">
+            <a class="Flèche" href="page2.xhtml">&#8656;</a>
+
+            <a class="home" href="../HTML/index.html">HOME </a>
+
+            <a class="Flèche" href="#H">
+                &#8657;
+            </a>
+
+            <a  class="Flèche" href="page4.html">
+                &#8658;
+            </a>
+
         </div>
 
-        <script type="text/javascript" src="../Javascript/JS3.js"></script>
+        <script src="../Javascript/JS3.js"></script>
     </body>
 </html>

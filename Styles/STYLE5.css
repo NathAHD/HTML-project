@@ -1,0 +1,115 @@
+body{
+    margin: 0%;
+    background-color: rgb(51, 57, 143);
+    min-height: 200vh;
+    user-select: none;
+    color: aliceblue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    margin-left: 2%;
+}
+
+
+.Flèche{
+    background-color:aliceblue;
+    border:none;
+    padding: 0px ;
+    cursor: pointer;
+    border-radius: 20%;
+    text-decoration: none;
+    color: rgb(51, 57, 143);
+    font-size: 40px;
+
+}
+.home{
+    background-color:aliceblue;
+    border:none;
+    padding: 0px ;
+    font-size: 25px;
+    cursor: pointer;
+    border-radius: 20%;
+    text-decoration: none;
+    color: rgb(51, 57, 143);
+}
+.firstimg{
+    background-color: aliceblue;
+    border: solid 0px;
+    border-radius: 50px;
+    display: inline-block;
+    cursor: pointer;
+    width: 1cm;
+    height: 1cm;
+}
+.SCM{
+    margin-left: 13%;
+}
+
+.butt{
+    margin-left: 45%;
+}
+
+
+span i{
+    color:black;
+}
+
+h1{
+    display: inline-block;
+    background:linear-gradient(white, rgb(30, 190, 190));
+    color: black;
+    font-family: 'Roboto',sans-serif;
+    border-radius: 50px;
+    border: 6px solid black;
+    border-radius: 30px;
+    box-shadow: 5px 5px 10px #888;
+    animation: transition 1s ease-out;
+    transition: transform 0.3s ease-in-out;
+
+
+}
+p{
+    display: inline-block;
+    background:linear-gradient(white, rgb(30, 145, 190));
+    text-align: center;
+    color: black;
+    font-family: 'Roboto',sans-serif;
+    border-radius: 40px;
+
+}
+
+.menu{
+    visibility: hidden;
+}
+.menu a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+canvas {
+    border: 11px solid rgb(0, 0, 12);
+  }
+.menu.ouvert{
+    visibility: visible;
+}

@@ -18,7 +18,7 @@
             </ul>
             <ul class="menu-content">
                 <li>
-                    <a>Scène de climax</a>
+                    <a href="#climax">Scène de climax</a>
                 </li>
                 <li>
                     <a href="#2sommaire">Pages suivantes</a>
@@ -33,21 +33,21 @@
         </div>
         <br>
         <div class="corps">
-        <h2><b>Scène de climax</b></h2>
+        <h2 id="climax"><b>Scène de climax</b></h2>
         <p>
-            <span><i>Harry</i>:</span>  Dépêche-toi, <i>Charlotte</i> ! Nous manquons de temps. Enclenche la séquence de lancement pour les machines. Il faut les faire décoller avant qu'XORB ne nous atteigne.
+            <span><i>Harry</i>:</span>  Dépêche-toi, <i>Charlotte</i> ! Nous manquons de temps. Enclenche la séquence de lancement pour la machines. Il faut la faire décoller avant qu'XORB ne nous atteigne.
             <br><br>
-            <span><i>Charlotte</i>:</span>   <i>Harry</i>, j'essaie, mais les systèmes sont sous une pression énorme. Les niveaux de radiation sont maudits.
+            <span><i>Charlotte</i>:</span>   <i>Harry</i>, j'essaie, mais le système est sous une pression énorme. Les niveaux de radiation sont maudits.
             <br><br>
-            <span><i>Harry</i>:</span>  Pas le temps pour les excuses, <i>Charlotte</i> ! On ne peut pas laisser tout notre travail disparaître. Les Machines doivent quitter la planète à temps. Ignore les protocoles de sécurité, pousse le calibrage au maximum et programme l'hyper-vitesse.
+            <span><i>Harry</i>:</span>  Pas le temps pour les excuses, <i>Charlotte</i> ! On ne peut pas laisser tout notre travail disparaître. La Machine doit quitter la planète à temps. Ignore les protocoles de sécurité, pousse le calibrage au maximum et programme l'hyper-vitesse.
             <br><br>
-            <span><i>Charlotte</i>:</span>  J'essaie, Parziva ! Mais c'est risqué. On manipule des niveaux d'énergie inédits. Si on se trompe...
+            <span><i>Charlotte</i>:</span>  J'essaie, Harry ! Mais c'est risqué. On manipule des niveaux d'énergie inédits. Si on se trompe...
             <br><br>
-            <span><i>Harry</i>:</span>  On ne peut pas se permettre de penser aux "si" maintenant, <i>Charlotte</i>. Le dernier espoir de Terre 43 réside dans ces machines. Elles contiennent des êtres à notre image. Fais ce qu'il faut.
+            <span><i>Harry</i>:</span>  On ne peut pas se permettre de penser aux "si" maintenant, <i>Charlotte</i>. Le dernier espoir de Terre 43 réside dans cette machine. Elle contient des êtres à notre image. Fais ce qu'il faut.
             <br><br>
-            <span><i>Charlotte</i>:</span>  (tapant frénétiquement) Séquence de lancement en cours. Cinq machines prêtes pour le déploiement en hyper-vitesse.
+            <span><i>Charlotte</i>:</span>  (tapant frénétiquement) Séquence de lancement en cours. Machine prête pour le déploiement en hyper-vitesse.
             <br><br>
-            <span><i>Harry</i>:</span>  (observant le compte à rebours) On n'a qu'une chance. Si XORB nous rattrape avant qu'elles n'atteignent la Terre D1...
+            <span><i>Harry</i>:</span>  (observant le compte à rebours) On n'a qu'une chance. Si XORB nous rattrape avant qu'elle n'atteigne la Terre D1...
             <br><br>
             <span><i>Charlotte</i>:</span>  Ça n'arrivera pas, <i>Harry</i>. Fais-moi confiance. On a calibré la trajectoire à la perfection.
             <br><br>
@@ -57,9 +57,9 @@
             <br><br>
             <span><i>Harry</i>:</span>  (acquiesçant) Fais-le, <i>Charlotte</i>. L'humanité compte sur nous.
             <br><br>
-            La pièce tremble alors que les hyper-propulseurs rugissent. Les machines, ressemblant à des fusées futuristes, s'élèvent dans le ciel à des vitesses incompréhensibles.
+            La pièce tremble alors que les hyper-propulseurs rugissent. La machine, s'élève dans le ciel à des vitesses incompréhensibles.
             <br><br>
-            <span><i>Charlotte</i>:</span>  Machines lancées, <i>Harry</i>. Elles sont en route vers la Terre D1.
+            <span><i>Charlotte</i>:</span>  Machine lancée, <i>Harry</i>. Elle est en route vers la Terre D1.
             <br><br>
             <span><i>Harry</i>:</span>  (observant les écrans) On l'a fait, <i>Charlotte</i>. Contre vents et marées, on l'a fait.
             <br><br>
@@ -90,7 +90,7 @@
                 </table>
             </nav>
             <br><br>
-            <form id="form" action="index.html" method="post">
+            <form id="form" onsubmit="return Form()">
                 <fieldset>
                     <legend>ENTREZ VOS INFOS</legend>
                     <label for="NOM"> Entrez votre nom:</label>
@@ -106,11 +106,11 @@
                     <button type="reset" value="Effacer">Effacer</button>
                 </fieldset>
             </form> 
-            <form id="form2" action="page2.xhtml" method="post">
+            <form id="form2" onsubmit="return validerFormulaire()">
                 <fieldset>
                     <legend>DATE</legend>
                     <label class="ip" id="label" for="date">À quelle date lisez vous cette histoire</label>
-                    <input class="ip" type="date" id="date" name="date" value="2023-12-14" min="2023-12-14" max="2025-02-12"/>
+                    <input class="ip" type="datetime-local" id="date" name="date" />
                     <br>
                 </fieldset>
                     <br>

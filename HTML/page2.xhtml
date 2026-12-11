@@ -11,16 +11,16 @@
     </head>
     <body>
         <h1>S-CLONE MACHINE</h1>
-        <div class="deroulant"><button id="PART3" class="deroul"><h2>SOMMAIRE</h2></button>
+        <div class="deroulant"><button id="PART3" class="deroul" type="button"><span class="titre-sommaire">SOMMAIRE</span></button>
             <div class="contentderoul">
                 <ul>
                     <li><a href="#PART1">Story P1</a></li>
                     <li><a href="#PART2">Story P2</a></li>
                     <li><a href="#PART4">Tableau</a></li>
                 </ul>
-                <button class="button" >
-                    <span><a href="#BAS" > BAS DE PAGE</a></span>
-                </button>
+                <span class="button">
+                    <a href="#BAS"> BAS DE PAGE</a>
+                </span>
             </div>
         </div>
         <div class="TPIMG"><img src="../images/color3.jpeg" alt="image dune planete"  />
@@ -96,23 +96,21 @@
         <hr/>
         <hr/>
         <div class="Final">
-            <button class="back">
+            <div class="back">
                 <h3>
-                    <a id="BAS" href="#PART3">&#8657;</a>
+                    <a id="BAS" href="#PART3" onclick="Scroll('PART3'); return false;">&#8657;</a>
                 </h3>
-            </button>
-            <button class="HOME">
+            </div>
+            <div class="HOME">
                 <h3>
-                    <a href="../HTML/index.html">HOME 
-                    </a>
+                    <a href="../HTML/index.html">HOME</a>
                 </h3>
-            </button>
-            <button class="NEXT">
+            </div>
+            <div class="NEXT">
                 <h3>
-                    <a href="page3.html">&#8658;
-                    </a>
+                    <a href="page3.html">&#8658;</a>
                 </h3>
-            </button>
+            </div>
         </div>
         <script type="text/javascript" src="../Javascript/JS2.js"></script>
     </body>

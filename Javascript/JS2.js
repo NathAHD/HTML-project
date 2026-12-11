@@ -1,5 +1,5 @@
 window.onload = function () {
-  window.location.href = "#";
+
   scrollToTop();
 };
 
@@ -10,4 +10,15 @@ function scrollToTop() {
     top: h1Position,
     behavior: "smooth",
   });
+}
+
+function Scroll(targetId) 
+{
+  var targetElement = document.getElementById(targetId);
+
+  if (targetElement) {
+      targetElement.scrollIntoView({
+          behavior: 'smooth',
+      });
+  }
 }

@@ -75,6 +75,13 @@ ul{
     cursor: pointer;
     border-radius: 20%;
 }
+.titre-sommaire{
+    display: block;
+    margin: 10px 4px;
+    color: aqua;
+    font-size: 18px;
+    font-weight: bold;
+}
 .deroulant:hover{
     transform:scale(1,1.2);
 
