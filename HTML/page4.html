@@ -1,117 +1,113 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <title>S-CLONE MACHINE 3</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta name="description" content="Quatrème page racontant l'histoire original de Nathan sur la SCLONE MACHINE" />
-    <meta name="author" content="AHOUANDJINOU Nathan et ALJANE Chainaze" />
-    <link rel="stylesheet" type="text/css" href="../Styles/STYLE4.css"/> 
-    <link rel="shortcut icon" href="../images/color2.jpeg"/>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S-CLONE MACHINE · Chapitre 3</title>
+    <meta name="description" content="Quatrième page racontant l'histoire originale de Nathan sur la S-CLONE MACHINE">
+    <meta name="author" content="AHOUANDJINOU Nathan et ALJANE Chainaze">
+    <link rel="shortcut icon" href="../images/color2.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/univers.css">
 </head>
-<body>
-    <div class="block">
-        <div class="sommaire">
-            <img class="firstimg" src="../images/îconehamb.png" alt="îcone sommaire">
-            <nav class="menu">
-                <a href="#P">Piéce clés</a>
-                <br><br>
-                <a href="#table">Tableau</a>
-                <br><br>
-                <a href="#butt">Bas de page</a>
-                <br>
-            </nav>
+<body data-ambiance="mission">
+    <div class="fond"></div>
+    <div class="voile"></div>
+    <div class="nebuleuse neb1"></div>
+    <div class="nebuleuse neb2"></div>
+    <div class="nebuleuse neb3"></div>
+    <canvas id="etoiles"></canvas>
+    <div class="progression" id="progression"></div>
+
+    <nav class="haut">
+        <a class="logo" href="index.html">S-CLONE <span>MACHINE</span></a>
+        <ul class="chapitres">
+            <li><a href="index.html">00</a></li>
+            <li><a href="page2.xhtml">01</a></li>
+            <li><a href="page3.html">02</a></li>
+            <li><a href="page4.html">03</a></li>
+            <li><a href="page5.html">04</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="H">
+        <div class="surtitre">Chapitre 3 · Trois semaines avant XORB</div>
+        <h1>Dernière<br>ligne droite</h1>
+        <p>Harry conçoit, Charlotte fabrique, et les Brids partent aux quatre coins de l'univers chercher les pièces de la machine.</p>
+        <ul class="sommaire">
+            <li><a href="#equipe">L'équipe</a></li>
+            <li><a href="#P">Pièces clés</a></li>
+            <li><a href="#table">Les missions</a></li>
+        </ul>
+        <div class="defiler" aria-hidden="true"></div>
+    </header>
+
+    <main>
+        <section class="partie" id="equipe">
+            <div class="etiquette">L'équipe</div>
+            <h2>Au laboratoire</h2>
+            <div class="bloc panneau">
+                <div class="visuel">
+                    <div class="halo"></div>
+                    <img src="../images/ciel.jpg" alt="Le ciel de Terre D43">
+                </div>
+                <div class="texte">
+                    <p class="lettrine">Il est temps de commencer la conception de la machine. Harry, Charlotte, Rachelle, Micky, Mariam et Zachman sont réunis.</p>
+                    <p>Les Brids s'occuperont de réunir les équipements nécessaires ; Charlotte et Harry, de la réalisation. Harry conçoit et Charlotte fabrique.</p>
+                    <p>Bien qu'elle ne soit pas une Brids, Charlotte pourrait aisément en faire partie tant ses talents en mécanique sont prodigieux. Elle est si douée qu'on croirait qu'elle comprend le langage des machines, et même qu'elle leur parle. Qui d'autre pour être ingénieure en chef ? Aux côtés de Harry, physicien et concepteur de génie, ils allaient réussir.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="partie" id="P">
+            <div class="etiquette">Briefing</div>
+            <h2>Pièces clés</h2>
+            <p class="narration">Dans le laboratoire, Harry et Charlotte discutent avec les Brids.</p>
+            <div class="dialogue">
+                <p class="replique harry"><span class="perso">Harry</span>Il est temps d'aller chercher les éléments les plus importants de cette machine. Je compte sur vous.</p>
+                <p class="replique charlotte droite"><span class="perso">Charlotte</span>Faites attention aux vagues de radiations, elles sont assez violentes. XORB est encore à trois semaines de notre planète, mais sa présence se fait déjà ressentir. Prenez ces combinaisons anti-radiations : je les ai conçues spécialement pour vous.</p>
+                <p class="replique zachman"><span class="perso">Zachman</span>Merci Charlotte, tu es toujours aussi prévoyante. Mais quelle puissance, quand même, ce XORB.</p>
+                <p class="replique micky droite"><span class="perso">Micky</span>C'est vraiment une ordure. Comment peut-il commettre autant de planéticides et avoir la conscience tranquille ?</p>
+                <p class="replique mariam"><span class="perso">Mariam</span>C'est simple : t'as vu sa tête ? Il n'a juste pas de conscience.</p>
+                <p class="replique rachelle droite"><span class="perso">Rachelle</span>Je lui ferais bien sa fête si j'en avais le pouvoir. Mais arrêtons de parler de lui : on meurt dans trois semaines, alors il faut qu'on s'active.</p>
+                <p class="replique harry"><span class="perso">Harry</span>Je suis d'accord avec toi, Rachelle. Mettons-nous au travail. Voici un résumé de ce que vous devez savoir sur les pièces à trouver. Bonne chance, et ne mourez pas.</p>
+            </div>
+        </section>
+
+        <section class="partie" id="table">
+            <div class="etiquette">Ordre de mission</div>
+            <h2>Les quatre missions</h2>
+            <div class="tableau-hud">
+                <table class="hud">
+                    <caption>Pièces à récupérer</caption>
+                    <thead>
+                        <tr><th>Brids</th><th>Lieu</th><th>Pièce</th><th>Description</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Zachman</td><td>MMM</td><td>Propulseur sonique</td><td>Les Malevolent Melodies Mountains (MMM) émettent des fréquences maudites qui rendent fou quiconque y reste trop longtemps. Seul un Brids a une chance. On y trouve le propulseur sonique le plus performant de l'univers.</td></tr>
+                        <tr><td>Rachelle-Ross</td><td>Clan Sworden</td><td>Clé de feu</td><td>Un objet magique gardé depuis des générations par le clan Sworden, qui compte bien la garder jusqu'à sa mort. Leur armée dissuade quiconque essaierait de la voler. Mais face à la plus forte des Brids, leur puissance est remise en question.</td></tr>
+                        <tr><td>Micky</td><td>Pluton</td><td>Balise d'invisibilité</td><td>Une balise qui rend invisible tout ce qu'elle touche : c'est d'ailleurs pour ça que Pluton est invisible. Ayant passé sa vie à disputer des tournois sur différentes planètes, Micky est le mieux placé pour trouver Pluton et lui prendre sa balise.</td></tr>
+                        <tr><td>Mariam</td><td>Bételgeuse</td><td>Pierre de vie</td><td>Sur Bételgeuse se trouve une sphère lumineuse : quiconque la touche meurt. Elle renferme le microbe le plus dangereux au monde, mais aussi une pierre gelée qui permet une cryogénisation parfaite.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="dialogue" style="margin-top:50px">
+                <p class="replique charlotte"><span class="perso">Charlotte</span>Ah ! Quand je pense que tout ce qu'on peut faire, c'est fuir… Ça me frustre.</p>
+                <p class="replique harry droite"><span class="perso">Harry</span>Je comprends parfaitement… Quoi qu'il en soit, mettons-nous au travail. On a un prodige à construire.</p>
+                <p class="replique charlotte"><span class="perso">Charlotte</span>C'est parti.</p>
+            </div>
+        </section>
+
+        <div class="suite">
+            <a href="page3.html"><small>← Chapitre 2</small><strong>XORB et les Brids</strong></a>
+            <a class="droite" href="page5.html"><small>Chapitre 4 →</small><strong>Destruction et fin</strong></a>
         </div>
-        <h1 id="H" class="button_title">
-            <i>Dernière ligne droite</i>          
-        </h1>
-    </div>
-        <p>
-            Il est temps de commencer la conception de la machine. Harry, Charlotte,Rachelle,Micky,Mariam et Zachman sont réunis.
-            Les Brids s'occuperons de réunir les équipements nécéssaires, Charlotte et Harry s'occuperons de la réalisation.
-            Harry conçoit et Charlotte fabrique. bien qu'elle ne soit pas une Brids, elle pourrait aisément en faire partie en raison de ses talents prodigieux en mécanique.
-            Elle est tellement doué qu'on croirais qu'elle comprend le language des machines et même qu'elle leur parle.
-            Qui d'autre pour être ingénieur en chef de ce projet. Aux côtés de Harry, physicien et concepteur de génie, ils allaient réussir. 
-        </p>
-        <div class="corps">
-            <i id="P">Pieces clés</i>
-            <br><br>
-            Dans le laboratoire, Harry et Charlotte discutent avec les Brids.
-            <br><br>
-            <span><i>Harry</i>:</span> Il est temps d'aller chercher les éléments les plus importants de cette machine. Je compte sur vous les gars.
-            <br><br>
-            <span><i>Charlotte</i>:</span> Faîtes attention aux vagues de radiations assez violentes. 
-            XORB est encore à 3 semaines de notre planete mais sa présence se fait déjà ressentir.
-            Tenez des combinaison anti-radiations. Je les ais conçues spécialement pour vous.
-            <br><br>
-            <span><i>Zachman</i>:</span> Merci Charlotte , t'es toujours aussi prévoyante. Mais quel puissance quand même ce XORB.
-            <br><br>
-            <span><i>Micky</i>:</span> C'est vraiment une ordure. Comment peut-il commettre autant de planètocide et avoir la conscience tranquille?
-            <br><br>
-            <span><i>Mariam</i>:</span> C'est simple, t'as vu sa gueule , il n'a juste pas de conscience.
-            <br><br>
-            <span><i>Rachelle</i>:</span> Je lui ferais bien sa fête si j'en avait le pouvoir mais arrêtons de parler de lui, on meurt dans trois semaines donc faut qu'on s'active.
-            <br><br>
-            <span><i>Harry</i>:</span> Je suis d'accord avec toi Rachelle. Mettons nous au travail.
-            Tenez, voici un résumé de ce que vous devez savoir sur les pièces que vous devez trouver. Bonne chance et ne mourrez pas.
-            <br><br>
-        </div>
-        <table id="table">
-            <thead>
-                <tr>
-                    <th>Brids</th>
-                    <th>Lieux</th>
-                    <th>Pièces</th>
-                    <th>Description</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Zachman</td>
-                    <td>MMM</td>
-                    <td>Propulseur Sonique</td>
-                    <td>Le Malevolent Melodies Mountains (MMM), est un lieu émmetant des fréquences maudites qui peuvent rendre
-                        fou si on y est exposé trop longtemps. Seul un Brids à une chance. On y trouve le propulseur sonique le plus performant de l'univers</td>
-                </tr>
-                <tr>
-                    <td>Rachelle Ross</td>
-                    <td>Sworden clan</td>
-                    <td>Clé de feu</td>
-                    <td>La clé de feu est un objet magique gardé depuis des générations par le Clan Sworden et ils comptent bien la gardé jusqu'a leur mort.
-                        Ils possèdent une armée de combattant qui dissuade quiquonque essaierais de leur volé la clé.
-                        Mais face à la puissance de la plus forte des Brids,leur puissane est remis en question.
-                    </td>
-                </tr>
-                <tr>
-                    <td>Micky</td>
-                    <td>Pluton</td>
-                    <td>Balise d'invisibilité</td>
-                    <td>C'est une Balise qui rend invible tout ce qu'elle touche.
-                        C'est d'ailleur pour ça que Pluton est invisible. En ayant passé sa vie à disputé des tournois sur différentes planètes,
-                        il est le mieux placé pour trouvé l'emplacement de Pluton et lui prendre sa balise
-                    </td>
-                </tr>
-                <tr>
-                    <td>Mariam</td>
-                    <td>Bételgeuse</td>
-                    <td>Pierre de vie</td>
-                    <td>Sur Bételgeuse se trouve une sphère lumineuse. Quiquonque la touche, meurt.
-                        Elle renferme le microbe le plus dangereux au monde et également une pièrre gelé qui permet une cryogénisation parfaite.  </td>
-                </tr>
-            </tbody>
-        </table>
-        <br><br>
-        <span><i>Charlotte</i>:</span> Ahh! Quand je pense que tout ce qu'on peut faire c'est fuir, ça me frustre.
-        <br><br>
-        <span><i>Harry</i>:</span> Je comprend parfaitement.... <br> Quoi qu'il en soit, mettons nous au travail. On a un prodige à construire.
-        <br><br>
-        <span><i>Charlotte</i>:</span> C'est parti.
-    <div id="butt" class="butt">
-        <a class="Flèche" id="back" href="page3.html">&#8656;</a>
-        <a class="Flèche" id="BAS" href="#H">&#8657;</a>
-        <a class="HOME" href="../HTML/index.html">HOME</a>
-        <a class="Flèche" href="page5.html">&#8658;</a>
-    </div>
-    <script src="../Javascript/JS4.js"></script>
+    </main>
+
+    <footer>S-CLONE MACHINE · Nathan Ahouandjinou et Chainaze Aljane</footer>
+
+    <script src="../Javascript/univers.js"></script>
 </body>
 </html>

@@ -1,41 +1,11 @@
-window.onload = function () {
-  scrollToTop();
-};
+// Page 3 : bouton « Mode lecture »
+// Il coupe le fond animé et rend les panneaux opaques, pour lire plus confortablement.
+// (Theme() est appelée par onclick="Theme()" dans page3.html.)
 
-function scrollToTop() {
-  var SommairePosition = document.querySelector(".sommaire").offsetTop;
-
-  window.scrollTo({
-    top: SommairePosition,
-    behavior: "smooth",
-  });
-}
-
-// Menu hamburger : on bascule une classe (un seul clic suffit)
-var menu_c = document.querySelector(".menu");
-var vmenu = document.querySelector(".firstimg");
-
-function click() {
-  menu_c.classList.toggle("ouvert");
-}
-
-vmenu.addEventListener("click", click);
-
-// Thème clair / sombre.
-// Theme() est déjà appelée par onclick="Theme()" dans page3.html :
-// on ne rajoute pas d'addEventListener, sinon le thème change deux fois par clic.
 var CLIQUE = false;
 
 function Theme() {
-  var body = document.body;
-
-  if (CLIQUE) {
-    body.style.background = "";
-    body.style.color = "";
-  } else {
-    body.style.background = "black";
-    body.style.color = "white";
-  }
-
-  CLIQUE = !CLIQUE;
+    CLIQUE = !CLIQUE;
+    document.body.classList.toggle("lecture", CLIQUE);
+    document.getElementById("TH").textContent = CLIQUE ? "Mode univers" : "Mode lecture";
 }

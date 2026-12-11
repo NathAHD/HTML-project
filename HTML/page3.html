@@ -1,148 +1,152 @@
 <!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <title>S-CLONE MACHINE 2</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-        <meta name="description" content="Deuxi&egrave;me page racontant l&apos;histoire original de Nathan sur la SCLONE MACHINE" />
-        <meta name="author" content="AHOUANDJINOU Nathan et ALJANE Chainaze"/>
-        <link rel="stylesheet" type="text/css" href="../Styles/STYLE3.css"/> 
-        <link rel="shortcut icon" href="../images/color2.jpeg"/>
-    </head>
-    <body>
-        <section>
-            <div class="sommaire">
-                <img class="firstimg" src="../images/îconehamb.png" alt="îcone sommaire">
-                <nav class="menu">
-                    <a href="#Jup">Jupiter cliquable</a>
-                    <br>
-                    <a href="#vid">Vidéo</a>
-                    <br>
-                    <a href="#Brids">Les Brids</a>
-                    <br>
-                    <button id="TH" onclick="Theme()">Theme</button>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S-CLONE MACHINE · Chapitre 2</title>
+    <meta name="description" content="Troisième page racontant l'histoire originale de Nathan sur la S-CLONE MACHINE">
+    <meta name="author" content="AHOUANDJINOU Nathan et ALJANE Chainaze">
+    <link rel="shortcut icon" href="../images/color2.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/univers.css">
+</head>
+<body data-ambiance="xorb">
+    <div class="fond"></div>
+    <div class="voile"></div>
+    <div class="nebuleuse neb1"></div>
+    <div class="nebuleuse neb2"></div>
+    <div class="nebuleuse neb3"></div>
+    <canvas id="etoiles"></canvas>
+    <div class="progression" id="progression"></div>
 
-                </nav>
+    <nav class="haut">
+        <a class="logo" href="index.html">S-CLONE <span>MACHINE</span></a>
+        <ul class="chapitres">
+            <li><a href="index.html">00</a></li>
+            <li><a href="page2.xhtml">01</a></li>
+            <li><a href="page3.html">02</a></li>
+            <li><a href="page4.html">03</a></li>
+            <li><a href="page5.html">04</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="H">
+        <div class="surtitre">Chapitre 2 · Le destructeur des mondes</div>
+        <h1>XORB<br>et les Brids</h1>
+        <p>Là-haut, quelque part dans l'univers, un être que l'on appelle le dieu Uranus. Son vrai nom : XORB. Et il a un passé sanglant.</p>
+        <ul class="sommaire">
+            <li><a href="#xorb">XORB</a></li>
+            <li><a href="#Jup">Jupiter</a></li>
+            <li><a href="#vid">Vidéo</a></li>
+            <li><a href="#Brids">Les Brids</a></li>
+            <li><button id="TH" class="secondaire" type="button" onclick="Theme()">Mode lecture</button></li>
+        </ul>
+        <div class="defiler" aria-hidden="true"></div>
+    </header>
+
+    <main>
+        <section class="partie" id="xorb">
+            <div class="etiquette">Dossier n° 1</div>
+            <h2>Le dieu Uranus</h2>
+            <div class="bloc panneau">
+                <div class="visuel">
+                    <div class="halo"></div>
+                    <img src="../images/XORB.png" alt="XORB">
+                </div>
+                <div class="texte">
+                    <p class="lettrine">On l'appelle le dieu Uranus, mais il n'a rien de la divinité à laquelle on pense d'habitude. Son vrai nom, c'est XORB.</p>
+                    <p>Il a traîné sa puissance cosmique à travers des époques entières, semant le chaos partout où il passe. On parle de guerres cosmiques, de planètes balayées par des cyclones de 7 000 km de diamètre et de séismes de magnitude 25,7.</p>
+                    <p>Mais les détails restent flous : ses victimes ne sont souvent plus là pour raconter ce qui s'est passé.</p>
+                </div>
             </div>
-
-            <h1 id="H" class="button_title">
-                XORB et les Brids            
-            </h1>
+            <div class="bloc inverse panneau">
+                <div class="visuel">
+                    <img src="../images/battlefield2.jpeg" alt="Champ de bataille dévasté">
+                </div>
+                <div class="texte">
+                    <p>Les légendes racontent que XORB apparaît comme une tornade cosmique, libérant des énergies qui ravagent tout sur leur passage.</p>
+                    <p>Quand il choisit de détruire une planète, souvent par simple caprice, on peut déjà la considérer comme disparue. C'est l'apocalypse, à chaque fois.</p>
+                </div>
+            </div>
         </section>
-        <article>
-            <div>
-                Là-haut, quelque part dans l'univers, il y a un gars qu'on appelle le Dieu Uranus. 
-                Mais pour être honnête, il n'est pas vraiment le genre de divinité à laquelle on pense généralement. Son vrai nom, c'est XORB, et il a un passé sanglant. 
-                <br><br>
-                <img src="../images/XORB.png" alt="Photo de XORB"> <br>
-            </div>
-            <br><br>
 
-            <div>
-                XORB a traîné sa puissance cosmique à travers des époques entières, foutant le bazar partout où il passe. On parle de guerres cosmiques, de planètes qui se sont mangés des cycones de 7000KM de diamètre et des séismes de magnitudes 25,7 .
-                Mais le truc, c'est que les détails sont flous. Ses victimes ne sont souvent plus là pour raconter ce qui s'est passé. 
-                <br><br>
-                <img src="../images/battlefield2.jpeg" alt=" Champ de bataille dévasté"> <br>
+        <section class="partie" id="Jup">
+            <div class="etiquette">Dossier n° 2</div>
+            <h2>Jupiter, une victime</h2>
+            <div class="bloc panneau">
+                <div class="visuel">
+                    <div class="halo"></div>
+                    <a href="https://bit.ly/3RPXEFf" target="_blank" rel="noopener"><img src="../images/Jupiter.jpg" alt="Jupiter et sa grande tache rouge"></a>
+                    <span class="legende">Cliquez sur Jupiter pour en savoir plus</span>
+                </div>
+                <div class="texte">
+                    <p>La planète Jupiter a été l'une de ses victimes. Sa population extraterrestre a été décimée.</p>
+                    <p>En guise de signature, XORB a laissé tourner le cyclone de 5 000 km de diamètre qu'il avait créé. Aujourd'hui encore, il tourne.</p>
+                </div>
             </div>
-            <br><br>
+        </section>
 
-            <div id="Jup">
-                La planete jupither a été une victime. 
-                Sa population d'extraterrestre a été décimé mais en guise de signature, XORb a laisser tourner le cyclone de 5000KM de diamètre qu'il avait crée. 
-                <br><br>
-                <a href="https://bit.ly/3RPXEFf"> <img src="../images/Jupiter.jpg" alt="Jupiter"> <br>Pour plus d'infos</a>
+        <section class="partie">
+            <div class="etiquette">Dossier n° 3</div>
+            <h2>Son armée</h2>
+            <p class="narration">XORB dispose d'une armée de soldats redoutables, jamais vaincus, qui sèment le chaos sur son passage.</p>
+            <div class="galerie">
+                <img src="../images/War.jpeg" alt="Soldat de l'armée de XORB">
+                <img src="../images/War2.jpeg" alt="Soldat de l'armée de XORB">
+                <img src="../images/War3.jpeg" alt="Soldat de l'armée de XORB">
+                <img src="../images/burnedplanet.jpeg" alt="Planète détruite">
             </div>
-            <br><br>
-            <div>
-                Les légendes racontent comment XORB apparait comme une tornade cosmique, balançant des énergies qui ravagent tout sur leur passage. 
-                De plus, il dispose d'une armée de soldat redoutables et invaincu qui sème le chaos. 
-                <br><br>
-                <img src="../images/War.jpeg" alt="soldat"> 
-                <img src="../images/War2.jpeg" alt="soldat"> 
-                <img src="../images/War3.jpeg" alt="soldat">
+        </section>
+
+        <section class="partie" id="vid">
+            <div class="etiquette">Archive visuelle</div>
+            <h2>Sur sa trajectoire</h2>
+            <div class="ecran">
+                <video controls src="../Medias/exp_omQED5Z4.mp4"></video>
             </div>
-            <br><br>
-            <div>
-                Généralement quand il chosit de détruire une planete , souvent par caprice , on peut déja la consider disparu .
-                C'est l'apocalypse à chaque fois.
-                <br><br>
-                <img src="../images/burnedplanet.jpeg" alt="terre detruite"> <br>
+            <p class="narration forte">Terre D43, comme d'autres avant elle, est maintenant sur la trajectoire de XORB.</p>
+            <p class="narration">Mais comme de nombreuses planètes qui ont lutté avant elle, elle ne restera pas les bras croisés.</p>
+        </section>
+
+        <section class="partie" id="Brids">
+            <div class="etiquette">Dossier n° 4</div>
+            <h2>Les Brids</h2>
+            <div class="panneau texte" style="margin-bottom:30px">
+                <p>Terre D43 dispose d'un atout non négligeable. Il ne s'agit ni d'armes nucléaires ni d'armées massives, mais de personnes : cinq génies dotés d'un talent sans précédent dans leur domaine. On les appelle les Brids.</p>
             </div>
-            <br><br>
-            <video id="vid" controls src="../Medias/exp_omQED5Z4.mp4" ></video>
-            <br><br>
-            <div>
-                Terre D43, comme d'autres avant elle, est maintenant sur la trajectoire de Xorb. 
-                Mais comme de nombreuses planètes qui ont luté avant eux,ils ne resterons pas les bras croisés.
-                
-                (Illustrer tout ce qui est au dessus avec images et videos)
+            <div class="tableau-hud">
+                <table class="hud">
+                    <caption>Les cinq Brids</caption>
+                    <thead>
+                        <tr><th>Brids</th><th>Compétence</th><th>Description</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Harry</td><td>Physique</td><td>Le plus prodigieux physicien que le monde ait connu. Il est à l'origine de la théorie de la relativité et de la célèbre formule E = mc².</td></tr>
+                        <tr><td>Rachelle-Ross</td><td>Arts martiaux</td><td>L'expression « les apparences sont trompeuses » est née grâce à elle. C'est la personne à ne pas provoquer : elle maîtrisait déjà plusieurs styles de combat à seulement 4 ans et pouvait mettre K.O. n'importe qui.</td></tr>
+                        <tr><td>Micky</td><td>Basket-ball</td><td>Le basket a toujours été sa passion. Il ne le sait pas encore, mais il est le seul à pouvoir faire ce qu'il sait faire.</td></tr>
+                        <tr><td>Mariam</td><td>Médecine</td><td>Une figure emblématique de la science, reconnue pour son dévouement à la recherche. Sa passion et sa détermination ont fait d'elle une source d'inspiration pour les générations futures.</td></tr>
+                        <tr><td>Zachman</td><td>Musique</td><td>Un pilier de la musique classique, reconnu pour son génie et son sens inné de la mélodie. Il a porté à la perfection le concerto, la symphonie et la sonate.</td></tr>
+                    </tbody>
+                </table>
             </div>
-            
-            
-            En effet , terre D43 dispose d'un atout non négligeable. Il ne s'agit pas d'armes nucléaires ni d'armées massives. 
-            On parle ici de personnes; 5 personnes qualifiées de génies et dotées d'un talent sans précédant dans leur dommaine de predilection.
-            On les appels: Les Brids. On a :
-            <br><br>
-            <table id="Brids">
-                <thead>
-                    <tr>
-                        <td>Brids</td>
-                        <td>Compétences</td>
-                        <td>Description</td>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Harry</td>
-                        <td>Physique</td>
-                        <td>Le plus prodigieux physiciens que le monde ait connu. Il est à l'origine de la théorie de la relativité et de la célèbre formule E=mc²</td>
-                    </tr>
-                    <tr>
-                        <td>Rachelle-Ross</td>
-                        <td>Art-martiaux</td>
-                        <td>l'expression bien connue "les apparences sont trompeuses" est née grâce à elle.
-                             En effet, c'est la personne à ne pas embrouiller. Elle maîtrisait deja plusieurs styles de combats à seulement 4 ans et pouvais mettre K.O n'importe qui.</td>
-                    </tr>
-                    <tr>
-                        <td>Micky</td>
-                        <td>Basket-ball</td>
-                        <td>Le basket a toujours été sa passion. Il ne le sais toujours pas mais il est le seul à pouvoir faire ce qu'il sait faire.</td>
-                    </tr>
-                    <tr>
-                        <td>Mariam</td>
-                        <td>Médecine</td>
-                        <td>Mariam est une figure emblématique de la science, reconnue pour son dévouement à la recherche. 
-                            Sa passion pour la science et sa détermination ont fait d'elle une source d'inspiration pour les générations futures de chercheurs</td>
-                    </tr>
-                    <tr>
-                        <td>Zachman</td>
-                        <td>Musique</td>
-                        <td>Zachman est un pilier de la musique classique, reconnu pour son génie musical et son sens inné de la mélodie. Il a porté à un point de perfection le concerto, la symphonie, et la sonate</td>
-                    </tr>
-                </tbody>
-            </table>
-            <hr>
-            Ils constituent le futur de leur planète et par conséquent leur disparition serais synonyme de la disparition de l'histoire de toute leur planète. 
-            Ils ont donc décider de mettre leur dernier espoir dans un projet : "La S-Clone Machine". 
-            Il s'agit de transférer son âme dans une machine qui à son tour créera un nouveau corps en y injectant l'âme ,de la personne avant de l'envoyer sur terre. 
-            Ils aurais pu s'envoyer eux même mais ils manquent de temps car les preparatifs sont long. Dès lors , Harry et son assistante Charlotte se mette à concevoir la machine. Le projet de l'espoir est lancé. 
-        </article>
-        <br><br>
-        <div class="butt">
-            <a class="Flèche" href="page2.xhtml">&#8656;</a>
 
-            <a class="home" href="../HTML/index.html">HOME </a>
+            <div class="panneau texte" style="margin-top:30px">
+                <p>Ils constituent le futur de leur planète : leur disparition signifierait la disparition de toute son histoire. Ils décident donc de mettre leur dernier espoir dans un projet : la S-CLONE MACHINE.</p>
+                <p>Le principe : transférer leur âme dans une machine qui créera ensuite un nouveau corps pour l'y injecter, avant de l'envoyer sur Terre. Ils auraient pu partir eux-mêmes, mais les préparatifs sont trop longs. Harry et son assistante Charlotte se mettent alors à concevoir la machine.</p>
+                <p class="narration forte">Le projet de l'espoir est lancé.</p>
+            </div>
+        </section>
 
-            <a class="Flèche" href="#H">
-                &#8657;
-            </a>
-
-            <a  class="Flèche" href="page4.html">
-                &#8658;
-            </a>
-
+        <div class="suite">
+            <a href="page2.xhtml"><small>← Chapitre 1</small><strong>Les génies de Terre D43</strong></a>
+            <a class="droite" href="page4.html"><small>Chapitre 3 →</small><strong>Dernière ligne droite</strong></a>
         </div>
+    </main>
 
-        <script src="../Javascript/JS3.js"></script>
-    </body>
+    <footer>S-CLONE MACHINE · Nathan Ahouandjinou et Chainaze Aljane</footer>
+
+    <script src="../Javascript/univers.js"></script>
+    <script src="../Javascript/JS3.js"></script>
+</body>
 </html>

@@ -1,26 +1,5 @@
-window.onload = function () {
-  scrollToTop();
-};
-
-function scrollToTop() {
-  var SommairePosition = document.querySelector(".sommaire").offsetTop;
-
-  window.scrollTo({
-    top: SommairePosition,
-    behavior: "smooth",
-  });
-}
-
-// Menu hamburger : on bascule une classe (un seul clic suffit)
-var menu_c = document.querySelector(".menu");
-var vmenu = document.querySelector(".firstimg");
-
-function click() {
-  menu_c.classList.toggle("ouvert");
-}
-
-vmenu.addEventListener("click", click);
-
+// Page 5 : atelier canvas et volume de l'audio
+// (le fond étoilé et les animations sont dans univers.js)
 
 // ----- Canvas -----
 var canvas = document.getElementById("canvas");

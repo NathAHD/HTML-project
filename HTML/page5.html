@@ -1,207 +1,176 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <title>S-CLONE MACHINE 4</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta name="description" content="Cinquième page racontant l'histoire original de Nathan sur la SCLONE MACHINE" />
-    <meta name="author" content="AHOUANDJINOU Nathan et ALJANE Chainaze" />
-    <link rel="stylesheet" type="text/css" href="../Styles/STYLE5.css"/> 
-    <link rel="shortcut icon" href="../images/color2.jpeg"/>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S-CLONE MACHINE · Chapitre 4</title>
+    <meta name="description" content="Cinquième page racontant l'histoire originale de Nathan sur la S-CLONE MACHINE">
+    <meta name="author" content="AHOUANDJINOU Nathan et ALJANE Chainaze">
+    <link rel="shortcut icon" href="../images/color2.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/univers.css">
+    <style>
+        .atelier { display: grid; grid-template-columns: 260px 1fr; gap: 30px; align-items: start; }
+        .atelier canvas { width: 100%; max-width: 600px; height: auto; border-radius: 18px; border: 1px solid var(--bord); background: rgba(2, 3, 10, 0.5); }
+        .atelier input[type="color"] { width: 100%; height: 42px; border: 1px solid var(--bord); border-radius: 10px; background: transparent; }
+        .atelier input[type="range"] { width: 100%; accent-color: var(--accent); }
+        .renaissance .carte h3 { color: var(--accent); }
+        @media (max-width: 800px) { .atelier { grid-template-columns: 1fr; } }
+    </style>
 </head>
-<body>
-    <div>
-            <div class="sommaire">
-                <img id="H" class="firstimg" src="../images/îconehamb.png" alt="îcone sommaire">
-                <nav class="menu">
-                    <a href="#J">JourJ</a>
-                    <br><br>
-                    <a href="#S">S-CLONE machine</a>
-                    <br><br>
-                    <a href="#C">Canvas</a>
-                    <br>
-                </nav>
+<body data-ambiance="fin">
+    <div class="fond"></div>
+    <div class="voile"></div>
+    <div class="nebuleuse neb1"></div>
+    <div class="nebuleuse neb2"></div>
+    <div class="nebuleuse neb3"></div>
+    <canvas id="etoiles"></canvas>
+    <div class="progression" id="progression"></div>
+
+    <nav class="haut">
+        <a class="logo" href="index.html">S-CLONE <span>MACHINE</span></a>
+        <ul class="chapitres">
+            <li><a href="index.html">00</a></li>
+            <li><a href="page2.xhtml">01</a></li>
+            <li><a href="page3.html">02</a></li>
+            <li><a href="page4.html">03</a></li>
+            <li><a href="page5.html">04</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="H">
+        <div class="surtitre">Chapitre 4 · Le jour J</div>
+        <h1>Destruction<br>et fin</h1>
+        <p>Deux semaines ont passé. Les Brids reviennent avec les pièces. XORB, lui, est maintenant tout proche.</p>
+        <ul class="sommaire">
+            <li><a href="#retour">Le retour</a></li>
+            <li><a href="#J">Jour J</a></li>
+            <li><a href="#S">S-CLONE MACHINE</a></li>
+            <li><a href="#renaissance">Renaissance</a></li>
+            <li><a href="#C">Canvas</a></li>
+        </ul>
+        <div class="defiler" aria-hidden="true"></div>
+    </header>
+
+    <main>
+        <section class="partie" id="retour">
+            <div class="etiquette">Deux semaines plus tard</div>
+            <h2>Le retour des Brids</h2>
+            <p class="narration">Harry et Charlotte ont déjà construit plus de la moitié de la machine et n'attendent plus que les dernières pièces.</p>
+            <div class="dialogue">
+                <p class="replique charlotte"><span class="perso">Charlotte</span>Il manque Micky. Il est toujours à la recherche de la balise.</p>
+                <p class="replique rachelle droite"><span class="perso">Rachelle</span>Pourvu qu'il soit là à temps.</p>
+                <p class="replique zachman"><span class="perso">Zachman</span>Dis-moi Harry, à quoi servent les pièces qu'on a ramenées ?</p>
+                <p class="replique harry droite"><span class="perso">Harry</span>Je n'ai pas vraiment le temps de t'expliquer, mais je peux te parler des deux plus importantes. La clé de feu rendra la coque de la machine plus solide que jamais et la protégera des températures extrêmes de l'espace : après tout, elle va traverser au moins deux galaxies. La pierre de vie, elle, est de loin l'élément le plus important. Charlotte a conçu ce qu'elle appelle le « Souls Shield »… d'ailleurs, c'est nul comme nom.</p>
+                <p class="replique charlotte"><span class="perso">Charlotte</span>Eh ! Laisse mon imagination se faire plaisir.</p>
+                <p class="replique harry droite"><span class="perso">Harry</span>Haha, bon, bref. Je pense que tu es mieux placée pour leur expliquer.</p>
+                <p class="replique charlotte"><span class="perso">Charlotte</span>D'accord. Le Souls Shield est une boîte spéciale dans laquelle on range la pierre de vie, qui à son tour stocke les âmes. Je l'ai programmée pour qu'elle s'ouvre à l'arrivée. La machine créera alors un corps pour accueillir chacune d'entre elles. Les êtres créés seront à votre image, les Brids. Par contre, la S-CLONE MACHINE adaptera leurs capacités pour qu'ils ne soient pas trop différents des habitants de leur planète. Et évidemment, ils n'auront aucun de vos souvenirs.</p>
+                <p class="replique mariam droite"><span class="perso">Mariam</span>Quel travail prodigieux ! Bravo.</p>
+                <p class="replique charlotte"><span class="perso">Charlotte</span>Hehe, merci !</p>
+            </div>
+        </section>
+
+        <section class="partie" id="J">
+            <div class="saut">Une semaine plus tard · Jour J</div>
+            <div class="dialogue">
+                <p class="replique charlotte"><span class="perso">Charlotte</span>C'est le jour J. J'ai peur, Harry. Micky n'est toujours pas revenu.</p>
+                <p class="replique zachman droite"><span class="perso">Zachman</span>J'espère qu'il est toujours en vie.</p>
+                <p class="narration forte">Soudain, un grondement de tonnerre assourdissant retentit. Le ciel prend une teinte violette et l'air devient lourd.</p>
+                <p class="replique mariam"><span class="perso">Mariam</span>Nous y voilà. Il est là, le destructeur des mondes.</p>
+                <p class="narration">Au même moment, Micky arrive en trombe à bord de son vaisseau.</p>
+                <p class="replique rachelle droite"><span class="perso">Rachelle</span>Micky ! T'es enfin revenu !</p>
+                <p class="replique micky"><span class="perso">Micky</span>Oui, cette planète n'est pas simple à trouver. Je suis doué pour les sauvetages de dernière minute. <em>(Il remet la balise d'invisibilité à Charlotte.)</em></p>
+                <p class="narration">Ils terminent la machine aussi vite que possible : le temps n'a jamais été aussi compté. Les Brids font leurs brefs adieux à Harry et Charlotte, puis entrent dans des capsules pour que leurs âmes soient extraites.</p>
+                <p class="narration forte">Harry était le dernier Brids sur place… mais son âme avait déjà été extraite. Comment est-ce possible ? Le Harry présent n'est qu'un clone. Il avait tout prévu.</p>
+            </div>
+        </section>
+
+        <section class="partie" id="S">
+            <div class="etiquette">Séquence de lancement</div>
+            <h2>La S-CLONE MACHINE</h2>
+            <div class="bloc panneau">
+                <div class="visuel">
+                    <div class="halo"></div>
+                    <img src="../images/S-clonemachine.png" alt="La S-CLONE MACHINE">
+                </div>
+                <div class="texte">
+                    <p class="lettrine">Le moment est venu. Lancez le son du décollage, puis lisez la scène finale.</p>
+                    <audio controls id="audio" src="../Medias/rocketmp3-94928.mp3"></audio>
+                    <div class="actions" style="margin-top:14px">
+                        <button type="button" class="secondaire" onclick="Vol(0.5)">Volume à 50 %</button>
+                        <button type="button" class="secondaire" onclick="Vol(1)">Volume à 100 %</button>
+                    </div>
+                </div>
             </div>
 
-            <h1 class="button_title">
-                Destruction et fin
-            </h1>
-
-            <p>Apres deux semaines, les Brids reviennent avec les pièces demandées.
-                Harry et Charlotte avaient déjà construis plus de la moitié de la machine et attendaient les dernières pièces. XORB était maintenant très proche.
-            </p>
-            <div>
-                <span><i>Charlotte</i>:</span> Il reste Micky.Il est toujours à la recherche de la balise.
-                <br><br>
-                <span><i>Rachelle</i>:</span> Pourvu qu'il soit là à temps.
-                <br><br>
-                <span><i>Zachman</i>:</span> Dis moi Harry à quoi servir les pièces qu'on a ramener 
-                <br><br>
-                <span><i>Harry</i>:</span> Je n'ai pas vraimentle temps de t'expliquer mais je peux te parler des deux plus Importante.
-                La clé de feu rendra la coque de la machine plus solide que jamais et la protègera des températures extrème dans l'espace.
-                Après tout, elle va traversée au moins deux galaxies. La pièrre de vie quant à elle est de loin l'élément le plus important. 
-                Charlotte  a conçu se qu'elle appelle "Souls shield", d'ailleurs c'est nul commme nom.
-            <br><br>
-                <span><i>Charlotte</i>:</span> ehhh , laisse mon imagination se faire plaisir.
-                <br><br>
-                <span><i>Harry</i>:</span> Haha ,bon bref, je pense que t'es mieux placé pour leur expliquer alors.
-            <br><br>
-                <span><i>Charlotte</i>:</span> D'accord; alors la "Souls shield" est une boîte spéciale dans laquelle doit être stocké la pièrre de vie qui à son tour stocke des âmes.
-                Je l'ai programmer pour quelle s'ouvre dans trois années lumière. La boîte s'ouvrira alors et la machine créera des corps pour stocker chacune d'entre elles.
-                Les êtres crées seront à votre image les Brids.
-                Parcontre, la S-Clone machine adaptera leur capacitées pour qu'ils ne soit pas trop différents des gens de leur planète. Evidemment,ils n'auront aucun de vos souvenir.
-                <br><br>
-                <span><i>Mariam</i>:</span> Quel travail prodigieux! Bravo.
-                <br><br>
-                <span><i>Charlotte</i>:</span> Hehe merci!
-                <br><br>
-                <p id="J"> Une semaine plus tard(Jour J)</p>
-                <br><br>
-                <span><i>Charlotte</i>:</span> C'est le jour J. J'ai peur Harry, Micky n'est toujour pas revenu.
-                <br><br>
-                <span><i>Zachman</i>:</span> J'espère qu'il est toujours en vie.
-                <br><br>
-                <p>Soudain, un grondement de tonnere assourdissant se fit entendre, le ciel prît une couleur violêtre et l'air devint lourd. </p>
-                <br><br>
-                <span><i>Mariam</i>:</span> Here we go,il est là , le destructeur des mondes.
-                <br><br>
-                <p>Au même moment Micky arriva en trombes à bords de son vaisseau.
-                </p>
-                <br><br>
-                <span><i>Rachelle</i>:</span> Super Micky t'es revenu enfin !
-                <br><br>
-                <span><i>Micky</i>:</span> Oui cette planette n'est pas simple à trouver. Je suis doué pour les sauvetages de dernière minutes ( En remettant la balise d'invisibilité à Charlotte  )
-                <br><br>
-                <p>Toute de suite, ils se mirent à terminer la machine le plus rapidement possible . Il savaient que le temps etait plus pressé que jamais. 
-                    Les Brids firent leurs brefs adieux à Harry et Charlotte et entrèrent dans des capsules pour que leurs âmes soient extraites.
-                    Harry etait le dernier Brids restant mais il avait déjà extrait son âmes. Mais comment est-ce possible? C'est simple le Harry présent n'est qu'un clone. Il avait déjà tout prévu.
-                </p> 
-                <br><br>
-                <span><i>Harry</i>:</span>  Dépêche-toi, <i>Charlotte</i> ! Nous manquons de temps. Enclenche la séquence de lancement pour la machines. Il faut la faire décoller avant qu'XORB ne nous atteigne.
-                <br><br>
-                <span><i>Charlotte</i>:</span>   <i>Harry</i>, j'essaie, mais le système est sous une pression énorme. Les niveaux de radiation sont maudits.
-                <br><br>
-                <span><i>Harry</i>:</span>  Pas le temps pour les excuses, <i>Charlotte</i> ! On ne peut pas laisser tout notre travail disparaître. La Machine doit quitter la planète à temps. Ignore les protocoles de sécurité, pousse le calibrage au maximum et programme l'hyper-vitesse.
-                <br><br>
-                <span><i>Charlotte</i>:</span>  J'essaie, Harry ! Mais c'est risqué. On manipule des niveaux d'énergie inédits. Si on se trompe...
-                <br><br>
-                <span><i>Harry</i>:</span>  On ne peut pas se permettre de penser aux "si" maintenant, <i>Charlotte</i>. Le dernier espoir de Terre 43 réside dans cette machine. Elle contient des êtres à notre image. Fais ce qu'il faut.
-                <br><br>
-                <span><i>Charlotte</i>:</span>  (tapant frénétiquement) Séquence de lancement en cours. Machine prête pour le déploiement en hyper-vitesse.
-                <br><br>
-                <span><i>Harry</i>:</span>  (observant le compte à rebours) On n'a qu'une chance. Si XORB nous rattrape avant qu'elle n'atteigne la Terre D1...
-                <br><br>
-                <span><i>Charlotte</i>:</span>  Ça n'arrivera pas, <i>Harry</i>. Fais-moi confiance. On a calibré la trajectoire à la perfection.
-                <br><br>
-                <span><i>Harry</i>:</span>  (observant les écrans) Les lectures sont critiques. La foutue atmosphère se déchire. On est à court de temps.
-                <br><br>
-                <span><i>Charlotte</i>:</span>  (d'un ton grave) On doit activer les hyper-propulseurs maintenant. Tiens-toi prêt. Ça va être un voyage mouvementé.
-                <br><br>
-                <span><i>Harry</i>:</span>  (acquiesçant) Fais-le, <i>Charlotte</i>. L'humanité compte sur nous.
-                <br><br>
-                <img id="S" class="SCM" src="../images/S-clonemachine.png" alt="S-CLONE Machine">
-                <br><br>
-                <audio controls id="audio" src="../Medias/rocketmp3-94928.mp3"></audio>
-                <button onclick="Vol(0.5)">Volume à 50 %</button>
-                <br><br>
-                La pièce tremble alors que les hyper-propulseurs rugissent. La machine, s'élève dans le ciel à des vitesses incompréhensibles.
-                <br><br>
-                <span><i>Charlotte</i>:</span>  Machine lancée, <i>Harry</i>. Elle est en route vers la Terre D1.
-                <br><br>
-                <span><i>Harry</i>:</span>  (observant les écrans) On l'a fait, <i>Charlotte</i>. Contre vents et marées, on l'a fait.
-                <br><br>
-                Soudain, une force colossale secoue l'ensemble de l'installation. Le sol se fissure, et un cyclone de 7000KM de diamètre sévi à mesure que XORB approche.
-                <br><br>
-                <span><i>Harry</i>:</span>  (regardant <i>Charlotte</i>) Il ne nous reste plus beaucoup de temps. Ça a été un honneur de travailler avec toi, <i>Charlotte</i>.
-                <br><br>
-                <span><i>Charlotte</i>:</span>  (les yeux humides) De même, <i>Harry</i>. On a fait ce qu'on a pu.
-                <br><br>
-                La pièce est engloutie par le cyclone. <i>Harry</i> et <i>Charlotte</i> échangent un dernier regard, mélange de fierté et de tristesse.
-                <br><br>
-                <span><i>Harry</i>:</span>  (chuchotant) On a réussi, <i>Charlotte</i>. On les a tous envoyé et une nouvelle vie les attend.
-                <br><br>
-                <span><i>Charlotte</i>:</span>  (souriant à travers ses larmes) En fin de compte, c'est tout ce qui compte.
-                <br><br>
-                Alors que le cyclone les submerge, <i>Harry</i> et <i>Charlotte</i> trouvent la paix dans leur sacrifice, fiers d'avoir accompli leur mission. La pièce s'efface dans l'obscurité, ne laissant que le souvenir de leur bravoure.
-                <br><br>
-                <p>Deux mois plus tard, la machine arrive sur Terre D1
-                    Les anciens Brids renaissent alors sous un nouveau jour.
-                    Marie Curie : Une pionnière de la science, dont les découvertes révolutionnaires en radioactivité ont ouvert la voie à de nouvelles avancées en physique et en médecine.
-                    Mozart : Un prodige musical dont les compositions classiques continuent d'émerveiller et d'inspirer, des siècles après leur création.
-                    Ronda Rousey : Une athlète exceptionnelle et une combattante déterminée, dont la force et la résilience ont redéfini le sport féminin.
-                    Albert Einstein : Un génie de la physique, dont la théorie de la relativité a transformé notre compréhension de l'univers.
-                    Michael Jordan : Un joueur de basket-ball incomparable dont l'agilité, la précision et l'esprit compétitif ont redéfini le sport, faisant de lui une véritable icône mondiale.
-                    Sa détermination et son talent ont inspiré d'innombrables athlètes et amateurs de sport à travers le monde.
-                </p>
-                <p>A vous de deviner quel est le Brids qui représente chacun d'eux.</p>
+            <div class="dialogue">
+                <p class="replique harry"><span class="perso">Harry</span>Dépêche-toi, Charlotte ! Nous manquons de temps. Enclenche la séquence de lancement de la machine. Il faut la faire décoller avant que XORB ne nous atteigne.</p>
+                <p class="replique charlotte droite"><span class="perso">Charlotte</span>Harry, j'essaie, mais le système est sous une pression énorme. Les niveaux de radiation sont maudits.</p>
+                <p class="replique harry"><span class="perso">Harry</span>Pas le temps pour les excuses ! Ignore les protocoles de sécurité, pousse le calibrage au maximum et programme l'hyper-vitesse.</p>
+                <p class="replique charlotte droite"><span class="perso">Charlotte</span>J'essaie ! Mais c'est risqué. On manipule des niveaux d'énergie inédits. Si on se trompe…</p>
+                <p class="replique harry"><span class="perso">Harry</span>On ne peut pas se permettre de penser aux « si » maintenant. Le dernier espoir de Terre D43 réside dans cette machine. Fais ce qu'il faut.</p>
+                <p class="replique charlotte droite"><span class="perso">Charlotte</span><em>(tapant frénétiquement)</em> Séquence de lancement en cours. Machine prête pour le déploiement en hyper-vitesse.</p>
+                <p class="replique harry"><span class="perso">Harry</span><em>(acquiesçant)</em> Fais-le, Charlotte. L'humanité compte sur nous.</p>
+                <p class="narration forte">La pièce tremble alors que les hyper-propulseurs rugissent. La machine s'élève dans le ciel à une vitesse incompréhensible.</p>
+                <p class="replique charlotte droite"><span class="perso">Charlotte</span>Machine lancée, Harry. Elle est en route vers la Terre D1.</p>
+                <p class="narration forte">Le sol se fissure, et un cyclone de 7 000 km de diamètre se déchaîne à mesure que XORB approche.</p>
+                <p class="replique harry"><span class="perso">Harry</span><em>(regardant Charlotte)</em> Ça a été un honneur de travailler avec toi, Charlotte.</p>
+                <p class="replique charlotte droite"><span class="perso">Charlotte</span><em>(les yeux humides)</em> De même, Harry. On a fait ce qu'on a pu.</p>
+                <p class="replique harry"><span class="perso">Harry</span><em>(chuchotant)</em> On a réussi. On les a tous envoyés, et une nouvelle vie les attend.</p>
+                <p class="replique charlotte droite"><span class="perso">Charlotte</span><em>(souriant à travers ses larmes)</em> En fin de compte, c'est tout ce qui compte.</p>
+                <p class="narration">Alors que le cyclone les submerge, Harry et Charlotte trouvent la paix dans leur sacrifice. La pièce s'efface dans l'obscurité, ne laissant que le souvenir de leur bravoure.</p>
             </div>
-            <div id="C">
-                <table>
+        </section>
 
-                    <thead>
-                
-                        <tr>
-                
-                            <th>Changer de couleur</th>
-                
-                            <th>Laisser une lettre</th>
-                
-                            <th>Taille du relief</th>
-                
-                            <th>Taille du tracé</th>
-                
-                            <th>Reliefs</th>
-                
-                
-                
-                        </tr>
-                
-                    </thead>
-                
-                    <tbody>
-                
-                        <tr>
-                
-                            <td><input type="color" id="color" value="#c234e1"></td>
-                
-                            <td><input type="text" id="valeurManuelle" maxlength="1"></td>
-                
-                            <td><input type="range" min="1" max="10" step="0.1" value="5" id="slider"></td>
-                
-                            <td><select id="choix" name="choix">
-                
-                        <option value="4" >4</option>
-                
+        <section class="partie renaissance" id="renaissance">
+            <div class="saut">Deux mois plus tard · Terre D1</div>
+            <h2>Renaissance</h2>
+            <p class="narration">La machine arrive sur Terre D1. Les anciens Brids renaissent sous un nouveau jour.</p>
+            <div class="fiche">
+                <div class="carte"><div class="num">01</div><h3>Marie Curie</h3><p>Une pionnière de la science, dont les découvertes sur la radioactivité ont ouvert la voie à de nouvelles avancées en physique et en médecine.</p></div>
+                <div class="carte"><div class="num">02</div><h3>Mozart</h3><p>Un prodige musical dont les compositions continuent d'émerveiller et d'inspirer, des siècles après leur création.</p></div>
+                <div class="carte"><div class="num">03</div><h3>Ronda Rousey</h3><p>Une athlète exceptionnelle et une combattante déterminée, dont la force et la résilience ont redéfini le sport féminin.</p></div>
+                <div class="carte"><div class="num">04</div><h3>Albert Einstein</h3><p>Un génie de la physique, dont la théorie de la relativité a transformé notre compréhension de l'univers.</p></div>
+                <div class="carte"><div class="num">05</div><h3>Michael Jordan</h3><p>Un joueur de basket incomparable, dont le talent et l'esprit de compétition ont fait une icône mondiale.</p></div>
+            </div>
+            <p class="citation">À vous de deviner quel Brids se cache derrière chacun d'eux.</p>
+        </section>
+
+        <section class="partie" id="C">
+            <div class="etiquette">Atelier</div>
+            <h2>Dessinez votre emblème</h2>
+            <div class="atelier panneau">
+                <div>
+                    <label for="color">Changer de couleur</label>
+                    <input type="color" id="color" value="#c234e1">
+                    <label for="valeurManuelle">Laisser une lettre</label>
+                    <input type="text" id="valeurManuelle" maxlength="1" placeholder="B, r, i, d ou s">
+                    <label for="slider">Taille du relief</label>
+                    <input type="range" min="1" max="10" step="0.1" value="5" id="slider">
+                    <label for="choix">Taille du tracé</label>
+                    <select id="choix" name="choix">
+                        <option value="4">4</option>
                         <option value="3">3</option>
-                
                         <option value="2">2</option>
-                
-                        <option value="1" >1</option></select></td>
-                
-                        <td><button id="bouton">Désactiver</button></td>
-                
-                        </tr>
-                
-                    
-                
-                    </tbody>
-                
-                </table>
+                        <option value="1">1</option>
+                    </select>
+                    <label for="bouton">Reliefs</label>
+                    <button id="bouton" type="button">Désactiver</button>
+                </div>
                 <canvas id="canvas" width="600" height="550"></canvas>
             </div>
-        <div class="butt">
-            <a class="Flèche" href="page4.html">&#8656;</a>
+        </section>
 
-            <a class="home" href="../HTML/index.html">HOME </a>
-
-            <a class="Flèche" href="#H">
-                &#8657;
-            </a>
-
+        <div class="suite">
+            <a href="page4.html"><small>← Chapitre 3</small><strong>Dernière ligne droite</strong></a>
+            <a class="droite" href="index.html"><small>Retour au début →</small><strong>Prologue</strong></a>
         </div>
-    </div>
+    </main>
 
+    <footer>S-CLONE MACHINE · Nathan Ahouandjinou et Chainaze Aljane</footer>
+
+    <script src="../Javascript/univers.js"></script>
     <script src="../Javascript/JS5.js"></script>
-
 </body>
 </html>
