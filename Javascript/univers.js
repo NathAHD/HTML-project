@@ -49,6 +49,9 @@
     var canvas = document.getElementById("etoiles");
     if (!canvas) return;
     var ctx = canvas.getContext("2d");
+    var largeur = 0, hauteur = 0;
+    // Écrans haute densité (téléphones) : plus de pixels pour des étoiles nettes, plafonné à 2 pour rester fluide.
+    var densitePixels = Math.min(window.devicePixelRatio || 1, 2);
     var etoiles = [];
     var filantes = [];
     var souris = { x: 0, y: 0 };
@@ -74,22 +77,32 @@
         };
     }
 
+    function ajusterCanvas() {
+        canvas.width = largeur * densitePixels;
+        canvas.height = hauteur * densitePixels;
+        canvas.style.width = largeur + "px";
+        canvas.style.height = hauteur + "px";
+        ctx.setTransform(densitePixels, 0, 0, densitePixels, 0, 0);
+    }
+
     function redimensionner() {
         // Sur téléphone, la barre d'adresse qui se cache change seulement la hauteur :
         // on garde alors les mêmes étoiles au lieu de tout retirer au hasard.
-        if (canvas.width === window.innerWidth && etoiles.length > 0) {
-            canvas.height = window.innerHeight;
+        if (largeur === window.innerWidth && etoiles.length > 0) {
+            hauteur = window.innerHeight;
+            ajusterCanvas();
             return;
         }
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        var aire = canvas.width * canvas.height;
+        largeur = window.innerWidth;
+        hauteur = window.innerHeight;
+        ajusterCanvas();
+        var aire = largeur * hauteur;
         etoiles = [];
 
         couches.forEach(function (c) {
             var nombre = Math.floor(aire * c.densite);
             for (var i = 0; i < nombre; i++) {
-                etoiles.push(creerEtoile(c, Math.random() * canvas.width, Math.random() * canvas.height));
+                etoiles.push(creerEtoile(c, Math.random() * largeur, Math.random() * hauteur));
             }
         });
 
@@ -97,17 +110,17 @@
         var nombreBande = Math.floor(aire / 1500);
         for (var j = 0; j < nombreBande; j++) {
             var t = Math.random();
-            var ecart = (Math.random() + Math.random() + Math.random() - 1.5) * canvas.height * 0.16;
-            var x = t * canvas.width * 1.2 - canvas.width * 0.1;
-            var y = canvas.height * 0.9 - t * canvas.height * 0.8 + ecart;
+            var ecart = (Math.random() + Math.random() + Math.random() - 1.5) * hauteur * 0.16;
+            var x = t * largeur * 1.2 - largeur * 0.1;
+            var y = hauteur * 0.9 - t * hauteur * 0.8 + ecart;
             etoiles.push(creerEtoile(couches[0], x, y));
         }
     }
 
     function lancerFilante() {
         filantes.push({
-            x: hasard(canvas.width * 0.2, canvas.width * 1.1),
-            y: hasard(-50, canvas.height * 0.4),
+            x: hasard(largeur * 0.2, largeur * 1.1),
+            y: hasard(-50, hauteur * 0.4),
             vx: -hasard(9, 15),
             vy: hasard(3, 6),
             vie: 1
@@ -115,7 +128,12 @@
     }
 
     function dessiner(t) {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        // Mode lecture : les étoiles sont cachées, inutile de les dessiner (économise la batterie).
+        if (document.body.classList.contains("lecture")) {
+            requestAnimationFrame(dessiner);
+            return;
+        }
+        ctx.clearRect(0, 0, largeur, hauteur);
         var defilement = window.scrollY;
 
         for (var i = 0; i < etoiles.length; i++) {
@@ -123,11 +141,11 @@
             var c = e.couche;
 
             if (!mouvementReduit) e.x -= c.vitesse;
-            if (e.x < -5) e.x = canvas.width + 5;
+            if (e.x < -5) e.x = largeur + 5;
 
             var px = e.x + souris.x * c.parallaxe * 40;
-            var py = (e.y - defilement * c.parallaxe) % canvas.height;
-            if (py < 0) py += canvas.height;
+            var py = (e.y - defilement * c.parallaxe) % hauteur;
+            if (py < 0) py += hauteur;
             py += souris.y * c.parallaxe * 40;
 
             var eclat = mouvementReduit ? 0.8 : 0.55 + 0.45 * Math.sin(t / e.rythme + e.phase);
