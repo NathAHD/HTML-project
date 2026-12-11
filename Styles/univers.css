@@ -341,6 +341,7 @@ table.hud tfoot td { color: var(--texte-doux); font-style: italic; text-align: c
 .carte .num { font-family: 'Orbitron', sans-serif; font-size: 0.75rem; color: var(--accent2); letter-spacing: .3em; }
 .carte h3 { font-size: 1rem; margin: 10px 0; }
 .carte p { margin: 0; color: var(--texte-doux); font-size: .95rem; }
+a.carte { text-decoration: none; }
 
 /* ---------- Médias ---------- */
 .ecran {
